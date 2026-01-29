@@ -48,6 +48,7 @@ A dataset from within an HPCC Systems cluster can be read via the Spark Datasour
 - **projectList**: *Optional* The columns that should be read from the HPCC Systems dataset.
 - **useTLK** *Optional* Defaults to false, determines whether or not the TLK (Top Level Key) should be used when reading index files.
 - **fileParts** *Optional* List of file parts to read; supports a comma-separated list of files, file part ranges, or a combination of both.
+- **stringProcessing** *Optional* Comma separated list of processing rules to apply to strings available rules: [NONE, TRIM, TRIM_FIXED, EMPTY_TO_NULL]. Default behavior is NONE. TRIM will apply left and right trim all strings, TRIM_FIXED will apply left trim and right trim for only fixed length strings, and EMPTY_TO_NULL will convert empty strings to a null value.\n"
 
 ---
 ## Troubleshooting:
